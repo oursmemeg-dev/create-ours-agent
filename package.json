@@ -1,0 +1,31 @@
+{
+  "name": "create-ours-agent",
+  "version": "1.0.0",
+  "description": "Zero-dependency CLI starter kit to scaffold an OURS AI Agent Passport, Live-Pyth Paper Perp Trader, Telegram Alpha Bot, or White-Label Storefront in under 5 minutes.",
+  "type": "module",
+  "bin": {
+    "create-ours-agent": "./bin/create-ours-agent.mjs"
+  },
+  "files": [
+    "bin/",
+    "lib/",
+    "README.md"
+  ],
+  "scripts": {
+    "test": "node --test ./test/*.test.mjs"
+  },
+  "keywords": [
+    "ours",
+    "ai-agent",
+    "mcp",
+    "perpetual-dex",
+    "bnb-chain",
+    "pyth-network",
+    "paper-trading",
+    "starter-kit"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
